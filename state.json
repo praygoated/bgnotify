@@ -1,9 +1,9 @@
 {
   "bot_stats": {
     "first_check_at": "2026-05-20T18:50:44.075159+00:00",
-    "last_check_at": "2026-11-28T14:40:40.364738+00:00",
-    "total_checks": 26058,
-    "total_restocks": 5
+    "last_check_at": "2026-11-28T14:50:43.957965+00:00",
+    "total_checks": 26059,
+    "total_restocks": 6
   },
   "dashboard_message_id": "1536515159437082797",
   "dashboard_names": [
@@ -177,7 +177,7 @@
       "3969080"
     ]
   },
-  "last_deploy_sha": "d0d353230f24e6548f54fa6b2f6a6b9eede0a9b2",
+  "last_deploy_sha": "05efbd6e8293d498e946f908e5947e99068f3b65",
   "products": {
     "https://bgpharmadrugs.to/product/minoxytop-5-mg-minoxidil-tablets-ip/": {
       "Minoxidil 5 mg": {
@@ -451,23 +451,25 @@
       },
       "Tirzepatide 30 mg": {
         "found": true,
-        "highest_price": "€ 44.91",
-        "highest_price_at": "2026-10-27T22:40:43.120364+00:00",
-        "in_stock": false,
-        "last_restock_at": "2026-09-28T18:50:36.356224+00:00",
+        "highest_price": "€ 45.58",
+        "highest_price_at": "2026-11-28T14:50:45.696481+00:00",
+        "in_stock": true,
+        "last_restock_at": "2026-11-28T14:50:45.696481+00:00",
         "lowest_price": "€ 42.91",
         "lowest_price_at": "2026-05-31T01:40:41.606813+00:00",
         "oos_periods": [
           {
             "end": "2026-09-28T18:50:36.356224+00:00",
             "start": "2026-09-07T21:01:12.116033+00:00"
+          },
+          {
+            "end": "2026-11-28T14:50:45.696481+00:00",
+            "start": "2026-11-08T21:40:48.271879+00:00"
           }
         ],
-        "out_since": "2026-11-08T21:40:48.271879+00:00",
-        "previous_price": "€ 44.53",
-        "price": "€ 44.88",
+        "previous_price": "€ 44.88",
+        "price": "€ 45.58",
         "price_history": [
-          44.06,
           44.12,
           44.47,
           44.38,
@@ -496,9 +498,10 @@
           44.51,
           44.55,
           44.53,
-          44.88
+          44.88,
+          45.58
         ],
-        "restock_count": 1
+        "restock_count": 2
       }
     },
     "https://bgpharmadrugs.to/product/roaccutane-20-mg-30-roche/": {
@@ -732,7 +735,7 @@
     "Crocs Lightning McQueen": {
       "currency": "",
       "in_stock": false,
-      "last_check_at": "2026-11-28T14:40:43.932934+00:00",
+      "last_check_at": "2026-11-28T14:50:47.246178+00:00",
       "price": "",
       "source": ""
     }
