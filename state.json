@@ -1,8 +1,8 @@
 {
   "bot_stats": {
     "first_check_at": "2026-05-20T18:50:44.075159+00:00",
-    "last_check_at": "2026-12-01T06:50:44.019026+00:00",
-    "total_checks": 26443,
+    "last_check_at": "2026-12-01T07:01:01.941361+00:00",
+    "total_checks": 26444,
     "total_restocks": 6
   },
   "dashboard_message_id": "1536515159437082797",
@@ -15,8 +15,6 @@
     "Roaccutane 20 mg (Roche)",
     "Minoxidil 5 mg",
     "Tretinoin",
-    "Azelaic Acid 20% 30g",
-    "Tazarotene 0.1% 60g",
     "Crocs Lightning McQueen"
   ],
   "dashboard_variants": [
@@ -57,20 +55,14 @@
       "label": "Tretinoin 0.05% 30g"
     },
     {
-      "key": "Azelaic Acid 20% 30 gr cream",
-      "label": "Azelaic Acid 20% 30g"
-    },
-    {
-      "key": "Tazarotene cream/gel 0.1% (60 G/ box)",
-      "label": "Tazarotene 0.1% 60g"
-    },
-    {
       "key": "Crocs Lightning McQueen",
       "label": "Crocs Lightning McQueen"
     }
   ],
   "error_report": {
-    "active": false
+    "active": true,
+    "fingerprint": "11921d369b64735918b55a68384c89a8549efd99",
+    "last_sent_at": "2026-12-01T07:01:05.855590+00:00"
   },
   "forum": {
     "last_check_at": "2026-12-01T06:40:43.958514+00:00",
@@ -178,7 +170,7 @@
       "3969934"
     ]
   },
-  "last_deploy_sha": "d6830a1dc02691a87f5d286b8fa1e73bf307db94",
+  "last_deploy_sha": "d2400874106ef2c086fc6200f7c5c22694ec3f3e",
   "products": {
     "https://bgpharmadrugs.to/product/minoxytop-5-mg-minoxidil-tablets-ip/": {
       "Minoxidil 5 mg": {
@@ -557,94 +549,6 @@
         "restock_count": 1
       }
     },
-    "https://bgpharmadrugs.to/product/skinoren-20-30-gr-cream-azelaic-acid/": {
-      "Azelaic Acid 20% 30 gr cream": {
-        "found": true,
-        "highest_price": "€ 18.37",
-        "highest_price_at": "2026-11-30T23:40:47.763540+00:00",
-        "in_stock": true,
-        "lowest_price": "€ 17.79",
-        "lowest_price_at": "2026-10-17T12:30:51.273543+00:00",
-        "previous_price": "€ 18.29",
-        "price": "€ 18.37",
-        "price_history": [
-          17.8,
-          17.82,
-          17.83,
-          17.89,
-          17.97,
-          17.92,
-          17.89,
-          17.88,
-          17.92,
-          17.87,
-          17.8,
-          17.82,
-          17.81,
-          17.95,
-          17.82,
-          17.91,
-          18.03,
-          18.08,
-          18.1,
-          18.12,
-          18.18,
-          18.22,
-          18.23,
-          18.24,
-          18.34,
-          18.23,
-          18.22,
-          18.23,
-          18.29,
-          18.37
-        ]
-      }
-    },
-    "https://bgpharmadrugs.to/product/tazaroten/": {
-      "Tazarotene cream/gel 0.1% (60 G/ box)": {
-        "found": true,
-        "highest_price": "€ 32.15",
-        "highest_price_at": "2026-11-30T23:40:47.763546+00:00",
-        "in_stock": true,
-        "lowest_price": "€ 31.13",
-        "lowest_price_at": "2026-10-17T12:30:51.273549+00:00",
-        "previous_price": "€ 32.00",
-        "price": "€ 32.15",
-        "price_history": [
-          31.2,
-          31.31,
-          31.44,
-          31.37,
-          31.3,
-          31.29,
-          31.36,
-          31.27,
-          31.16,
-          31.19,
-          31.17,
-          31.42,
-          31.18,
-          31.34,
-          31.55,
-          31.65,
-          31.68,
-          31.71,
-          31.82,
-          31.81,
-          31.88,
-          31.9,
-          31.92,
-          32.1,
-          31.91,
-          31.88,
-          31.89,
-          31.91,
-          32.0,
-          32.15
-        ]
-      }
-    },
     "https://bgpharmadrugs.to/product/tretinoin/": {
       "0.025% 20 grams": {
         "found": true,
@@ -736,7 +640,7 @@
     "Crocs Lightning McQueen": {
       "currency": "",
       "in_stock": false,
-      "last_check_at": "2026-12-01T06:50:47.316927+00:00",
+      "last_check_at": "2026-12-01T07:01:05.172435+00:00",
       "price": "",
       "source": ""
     }
