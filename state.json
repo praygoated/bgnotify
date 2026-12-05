@@ -1,8 +1,8 @@
 {
   "bot_stats": {
     "first_check_at": "2026-05-20T18:50:44.075159+00:00",
-    "last_check_at": "2026-12-05T00:40:38.890922+00:00",
-    "total_checks": 26982,
+    "last_check_at": "2026-12-05T00:50:39.553089+00:00",
+    "total_checks": 26983,
     "total_restocks": 6
   },
   "dashboard_message_id": "1536515159437082797",
@@ -179,7 +179,7 @@
       "3972267"
     ]
   },
-  "last_deploy_sha": "ac952ea9dd999413577535fedf32498f30136bb5",
+  "last_deploy_sha": "cac2a1ed3d269530e9613201e4b89742fd06704b",
   "products": {
     "https://bgpharmadrugs.to/product/minoxytop-5-mg-minoxidil-tablets-ip/": {
       "Minoxidil 5 mg": {
@@ -191,7 +191,6 @@
         "lowest_price_at": "2026-08-20T04:10:43.352483+00:00",
         "out_since": "2026-06-17T14:50:55.842568+00:00",
         "price_history": [
-          31.91,
           35.0,
           31.91,
           35.0,
@@ -220,7 +219,8 @@
           35.0,
           32.35,
           35.0,
-          32.35
+          32.35,
+          32.37
         ]
       }
     },
@@ -232,10 +232,9 @@
         "in_stock": true,
         "lowest_price": "€ 42.06",
         "lowest_price_at": "2026-05-31T01:40:41.606861+00:00",
-        "previous_price": "49.00$",
-        "price": "€ 45.29",
+        "previous_price": "€ 45.29",
+        "price": "€ 45.32",
         "price_history": [
-          49.0,
           45.11,
           49.0,
           45.11,
@@ -264,7 +263,8 @@
           49.0,
           45.29,
           49.0,
-          45.29
+          45.29,
+          45.32
         ]
       }
     },
@@ -283,10 +283,9 @@
             "start": "2026-06-17T20:50:44.984934+00:00"
           }
         ],
-        "previous_price": "€ 23.06",
-        "price": "€ 23.10",
+        "previous_price": "€ 23.10",
+        "price": "€ 23.12",
         "price_history": [
-          22.41,
           22.36,
           22.35,
           22.4,
@@ -315,7 +314,8 @@
           22.97,
           23.02,
           23.06,
-          23.1
+          23.1,
+          23.12
         ],
         "restock_count": 1
       },
@@ -352,15 +352,14 @@
       },
       "GHK CU 50 mg": {
         "found": true,
-        "highest_price": "€ 16.64",
-        "highest_price_at": "2026-12-03T23:40:55.887944+00:00",
+        "highest_price": "€ 16.65",
+        "highest_price_at": "2026-12-05T00:50:41.095228+00:00",
         "in_stock": true,
         "lowest_price": "€ 15.47",
         "lowest_price_at": "2026-09-09T22:30:48.481157+00:00",
-        "previous_price": "€ 16.60",
-        "price": "€ 16.64",
+        "previous_price": "€ 16.64",
+        "price": "€ 16.65",
         "price_history": [
-          16.17,
           16.13,
           16.1,
           16.09,
@@ -389,7 +388,8 @@
           16.53,
           16.57,
           16.6,
-          16.64
+          16.64,
+          16.65
         ]
       },
       "IGF-1 LR3 1 mg": {
@@ -399,8 +399,8 @@
       },
       "Retatrutide 30 mg": {
         "found": true,
-        "highest_price": "€ 73.94",
-        "highest_price_at": "2026-12-03T23:40:55.887991+00:00",
+        "highest_price": "€ 73.99",
+        "highest_price_at": "2026-12-05T00:50:41.095279+00:00",
         "in_stock": true,
         "last_restock_at": "2026-09-02T09:38:01.208172+00:00",
         "lowest_price": "€ 68.48",
@@ -415,10 +415,9 @@
             "start": "2026-08-09T18:40:50.595472+00:00"
           }
         ],
-        "previous_price": "€ 73.78",
-        "price": "€ 73.94",
+        "previous_price": "€ 73.94",
+        "price": "€ 73.99",
         "price_history": [
-          71.7,
           71.55,
           71.53,
           71.69,
@@ -447,14 +446,15 @@
           73.49,
           73.66,
           73.78,
-          73.94
+          73.94,
+          73.99
         ],
         "restock_count": 2
       },
       "Tirzepatide 30 mg": {
         "found": true,
-        "highest_price": "€ 46.21",
-        "highest_price_at": "2026-12-03T23:40:55.887982+00:00",
+        "highest_price": "€ 46.24",
+        "highest_price_at": "2026-12-05T00:50:41.095265+00:00",
         "in_stock": true,
         "last_restock_at": "2026-11-28T14:50:45.696481+00:00",
         "lowest_price": "€ 42.91",
@@ -469,10 +469,9 @@
             "start": "2026-11-08T21:40:48.271879+00:00"
           }
         ],
-        "previous_price": "€ 46.11",
-        "price": "€ 46.21",
+        "previous_price": "€ 46.21",
+        "price": "€ 46.24",
         "price_history": [
-          44.64,
           44.57,
           44.69,
           44.82,
@@ -501,7 +500,8 @@
           45.93,
           46.04,
           46.11,
-          46.21
+          46.21,
+          46.24
         ],
         "restock_count": 2
       }
@@ -521,10 +521,9 @@
             "start": "2026-06-13T20:10:46.910560+00:00"
           }
         ],
-        "previous_price": "€ 41.50",
-        "price": "€ 41.59",
+        "previous_price": "€ 41.59",
+        "price": "€ 41.62",
         "price_history": [
-          45.0,
           40.25,
           40.23,
           40.32,
@@ -553,7 +552,8 @@
           41.34,
           41.43,
           41.5,
-          41.59
+          41.59,
+          41.62
         ],
         "restock_count": 1
       }
@@ -561,51 +561,52 @@
     "https://bgpharmadrugs.to/product/skinoren-20-30-gr-cream-azelaic-acid/": {
       "Azelaic Acid 20% 30 gr cream": {
         "found": true,
-        "highest_price": "€ 18.48",
-        "highest_price_at": "2026-12-03T23:40:55.888027+00:00",
+        "highest_price": "€ 18.50",
+        "highest_price_at": "2026-12-05T00:50:41.095334+00:00",
         "in_stock": true,
         "lowest_price": "€ 18.37",
         "lowest_price_at": "2026-12-01T07:10:46.776903+00:00",
-        "previous_price": "€ 18.44",
-        "price": "€ 18.48",
+        "previous_price": "€ 18.48",
+        "price": "€ 18.50",
         "price_history": [
           18.37,
           18.41,
           18.44,
-          18.48
+          18.48,
+          18.5
         ]
       }
     },
     "https://bgpharmadrugs.to/product/tazaroten/": {
       "Tazarotene cream/gel 0.1% (60 G/ box)": {
         "found": true,
-        "highest_price": "€ 32.35",
-        "highest_price_at": "2026-12-03T23:40:55.888031+00:00",
+        "highest_price": "€ 32.37",
+        "highest_price_at": "2026-12-05T00:50:41.095341+00:00",
         "in_stock": true,
         "lowest_price": "€ 32.15",
         "lowest_price_at": "2026-12-01T07:10:46.777017+00:00",
-        "previous_price": "€ 32.28",
-        "price": "€ 32.35",
+        "previous_price": "€ 32.35",
+        "price": "€ 32.37",
         "price_history": [
           32.15,
           32.22,
           32.28,
-          32.35
+          32.35,
+          32.37
         ]
       }
     },
     "https://bgpharmadrugs.to/product/tretinoin/": {
       "0.025% 20 grams": {
         "found": true,
-        "highest_price": "€32.35",
-        "highest_price_at": "2026-12-03T23:40:55.888018+00:00",
+        "highest_price": "€32.37",
+        "highest_price_at": "2026-12-05T00:50:41.095320+00:00",
         "in_stock": true,
         "lowest_price": "€21.48",
         "lowest_price_at": "2026-09-09T22:30:48.481236+00:00",
-        "previous_price": "€32.28",
-        "price": "€32.35",
+        "previous_price": "€32.35",
+        "price": "€32.37",
         "price_history": [
-          22.36,
           22.35,
           22.4,
           22.34,
@@ -634,20 +635,20 @@
           32.15,
           32.22,
           32.28,
-          32.35
+          32.35,
+          32.37
         ]
       },
       "0.05% 30 grams": {
         "found": true,
-        "highest_price": "€32.35",
-        "highest_price_at": "2026-12-03T23:40:55.888023+00:00",
+        "highest_price": "€32.37",
+        "highest_price_at": "2026-12-05T00:50:41.095327+00:00",
         "in_stock": true,
         "lowest_price": "€21.48",
         "lowest_price_at": "2026-09-09T22:30:48.481243+00:00",
-        "previous_price": "€32.28",
-        "price": "€32.35",
+        "previous_price": "€32.35",
+        "price": "€32.37",
         "price_history": [
-          22.36,
           22.35,
           22.4,
           22.34,
@@ -676,7 +677,8 @@
           32.15,
           32.22,
           32.28,
-          32.35
+          32.35,
+          32.37
         ]
       }
     }
@@ -685,7 +687,7 @@
     "Crocs Lightning McQueen": {
       "currency": "",
       "in_stock": false,
-      "last_check_at": "2026-12-05T00:40:41.771291+00:00",
+      "last_check_at": "2026-12-05T00:50:42.573231+00:00",
       "price": "",
       "source": ""
     }
