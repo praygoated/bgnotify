@@ -1,8 +1,8 @@
 {
   "bot_stats": {
     "first_check_at": "2026-05-20T18:50:44.075159+00:00",
-    "last_check_at": "2026-12-14T06:01:08.774476+00:00",
-    "total_checks": 28307,
+    "last_check_at": "2026-12-14T06:10:40.379825+00:00",
+    "total_checks": 28308,
     "total_restocks": 6
   },
   "dashboard_message_id": "1536515159437082797",
@@ -180,7 +180,7 @@
       "3973184"
     ]
   },
-  "last_deploy_sha": "04d1ce98b2d9be9d6f51d92ef86c50a88099f5dc",
+  "last_deploy_sha": "89d37aee2a93fc5f6c812166f4a93a25fe80d25e",
   "products": {
     "https://bgpharmadrugs.to/product/minoxytop-5-mg-minoxidil-tablets-ip/": {
       "Minoxidil 5 mg": {
@@ -233,10 +233,9 @@
         "in_stock": true,
         "lowest_price": "€ 42.06",
         "lowest_price_at": "2026-05-31T01:40:41.606861+00:00",
-        "previous_price": "€ 45.51",
-        "price": "€ 45.41",
+        "previous_price": "€ 45.41",
+        "price": "49.00$",
         "price_history": [
-          49.0,
           44.97,
           45.51,
           49.0,
@@ -265,7 +264,8 @@
           45.51,
           49.0,
           45.51,
-          45.41
+          45.41,
+          49.0
         ]
       }
     },
@@ -699,7 +699,7 @@
     "Crocs Lightning McQueen": {
       "currency": "",
       "in_stock": false,
-      "last_check_at": "2026-12-14T06:01:12.615729+00:00",
+      "last_check_at": "2026-12-14T06:10:43.442284+00:00",
       "price": "",
       "source": ""
     }
